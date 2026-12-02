@@ -46,3 +46,4 @@
 - 2026-11-28 | Caso de uso: IA para el área legal y administrativa, menos horas en papeles (resumir contratos largos, comparar versiones, borradores de actas y cartas, vencimientos en Excel) | CTA mensaje / cotización
 - 2026-11-29 | Dato/beneficio: ¿cuántas horas pierde tu equipo al mes? (1 h al día × 10 colaboradores × 22 días = 220 horas que la IA puede devolver en tareas repetitivas) | CTA mensaje / cotización
 - 2026-11-30 | Tip rápido: Excel + IA, ¿datos desordenados? que la IA los limpie (quitar duplicados, separar nombres y apellidos, unificar formatos de fecha, corregir mayúsculas) | CTA mensaje / cotización
+- 2026-12-01 | Errores comunes: 4 errores al usar IA en el trabajo y cómo evitarlos (copiar sin revisar → verificar; pedir en una línea → contexto y formato; quedarse con el 1.er intento → pedir ajustes; cada quien a su manera → criterios comunes en equipo) | CTA mensaje / cotización

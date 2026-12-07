@@ -51,3 +51,4 @@
 - 2026-12-03 | Caso de uso: inducción de nuevo personal con IA, listo en días (manuales paso a paso, preguntas frecuentes internas, evaluaciones rápidas, procesos siempre al día) | CTA mensaje / cotización
 - 2026-12-04 | Mito vs. realidad: "la IA es solo para el área de TI" (cualquier área ahorra horas sin programar: contabilidad cuadres al día, RRHH comunicados ágiles, ventas cotizaciones rápidas, servicio respuestas ágiles) | CTA mensaje / cotización
 - 2026-12-05 | Pregunta gancho / caso de uso: ¿todavía cobrás a puro recordatorio? cuentas por cobrar con Excel + IA y automatización (saldos por antigüedad, recordatorios automáticos, prioridades de cobro, reporte semanal listo) | CTA cotización / mensaje
+- 2026-12-06 | Pregunta gancho / checklist: ¿tu equipo ya usa IA sin reglas claras? uso responsable de IA en la empresa (herramientas aprobadas, qué datos sí y cuáles no, revisión humana siempre, capacitación para todos) | CTA mensaje / cotización

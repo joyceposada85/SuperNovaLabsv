@@ -54,3 +54,4 @@
 - 2026-12-06 | Pregunta gancho / checklist: ¿tu equipo ya usa IA sin reglas claras? uso responsable de IA en la empresa (herramientas aprobadas, qué datos sí y cuáles no, revisión humana siempre, capacitación para todos) | CTA mensaje / cotización
 - 2026-12-07 | Tip de temporada: aguinaldo sin enredos con Excel + IA (días según antigüedad, proporcional por fecha de ingreso, alertas de errores, boletas listas para enviar) | CTA mensaje / cotización
 - 2026-12-08 | Tip rápido: Copilot en Outlook, tu bandeja de correo bajo control (resumir hilos largos, borradores con tu tono, detectar lo urgente, preparar reuniones) | CTA mensaje / cotización
+- 2026-12-09 | Checklist / pregunta gancho: 4 señales de que tu equipo necesita capacitación en IA (reportes que tardan días, copiar y pegar entre archivos, correos que se acumulan, probaron la IA y la dejaron) | CTA mensaje / cotización

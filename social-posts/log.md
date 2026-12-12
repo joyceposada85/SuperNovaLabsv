@@ -56,3 +56,4 @@
 - 2026-12-08 | Tip rápido: Copilot en Outlook, tu bandeja de correo bajo control (resumir hilos largos, borradores con tu tono, detectar lo urgente, preparar reuniones) | CTA mensaje / cotización
 - 2026-12-09 | Checklist / pregunta gancho: 4 señales de que tu equipo necesita capacitación en IA (reportes que tardan días, copiar y pegar entre archivos, correos que se acumulan, probaron la IA y la dejaron) | CTA mensaje / cotización
 - 2026-12-10 | Pregunta gancho / automatización: si se repite cada día, se puede automatizar con n8n + IA (datos de correos a Excel, formularios a tu base de datos, avisos de aprobación, respaldos automáticos) | CTA mensaje / cotización
+- 2026-12-11 | Tip de temporada / caso de uso: tu presupuesto 2027 listo en horas con Excel + IA (real vs. presupuestado, escenarios y proyecciones, alertas de desviaciones, gráficos para gerencia) | CTA mensaje / cotización

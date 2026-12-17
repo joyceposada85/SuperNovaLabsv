@@ -61,5 +61,4 @@
 - 2026-12-13 | Dato/beneficio: capacitar en IA no es gasto, es inversión (lo que la empresa recupera: horas libres cada semana, menos errores y reprocesos, procesos claros y estándar, equipo motivado y al día) | CTA cotización / mensaje
 - 2026-12-14 | Caso de uso / pregunta gancho: ¿cientos de comentarios? la IA los lee por vos, análisis de opiniones de clientes (clasifica por tema, detecta quejas urgentes, mide la satisfacción, resumen para gerencia) | CTA mensaje / cotización
 - 2026-12-15 | Tip de temporada / 4 pasos: tu memoria de labores 2026 sin desvelos con IA + Excel (reunir datos por área, resumir logros con IA, graficar cifras en Excel, revisar y validar todo) | CTA mensaje / cotización
-
 - 2026-12-16 | Tip rápido: antes de enviarlo, que la IA lo critique; IA como revisora de informes y propuestas (qué no se entiende, qué dato falta, qué objeción pondría el gerente o cliente, qué recortar) | CTA mensaje / cotización

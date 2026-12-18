@@ -62,3 +62,4 @@
 - 2026-12-14 | Caso de uso / pregunta gancho: ¿cientos de comentarios? la IA los lee por vos, análisis de opiniones de clientes (clasifica por tema, detecta quejas urgentes, mide la satisfacción, resumen para gerencia) | CTA mensaje / cotización
 - 2026-12-15 | Tip de temporada / 4 pasos: tu memoria de labores 2026 sin desvelos con IA + Excel (reunir datos por área, resumir logros con IA, graficar cifras en Excel, revisar y validar todo) | CTA mensaje / cotización
 - 2026-12-16 | Tip rápido: antes de enviarlo, que la IA lo critique; IA como revisora de informes y propuestas (qué no se entiende, qué dato falta, qué objeción pondría el gerente o cliente, qué recortar) | CTA mensaje / cotización
+- 2026-12-17 | Caso de uso: atención al cliente con IA, respondé rápido sin perder el trato humano (respuestas frecuentes listas, consultas por tema, borradores con tono amable, casos urgentes identificados) | CTA mensaje / cotización

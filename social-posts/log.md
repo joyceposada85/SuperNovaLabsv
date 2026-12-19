@@ -63,3 +63,4 @@
 - 2026-12-15 | Tip de temporada / 4 pasos: tu memoria de labores 2026 sin desvelos con IA + Excel (reunir datos por área, resumir logros con IA, graficar cifras en Excel, revisar y validar todo) | CTA mensaje / cotización
 - 2026-12-16 | Tip rápido: antes de enviarlo, que la IA lo critique; IA como revisora de informes y propuestas (qué no se entiende, qué dato falta, qué objeción pondría el gerente o cliente, qué recortar) | CTA mensaje / cotización
 - 2026-12-17 | Caso de uso: atención al cliente con IA, respondé rápido sin perder el trato humano (respuestas frecuentes listas, consultas por tema, borradores con tono amable, casos urgentes identificados) | CTA mensaje / cotización
+- 2026-12-18 | Tip rápido: ¿negocios en inglés? la IA te echa la mano, traducir y redactar para clientes y proveedores (correos a proveedores, fichas técnicas traducidas, contratos resumidos, tono y gramática revisados; siempre con revisión humana) | CTA mensaje / cotización

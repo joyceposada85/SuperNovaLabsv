@@ -67,3 +67,4 @@
 - 2026-12-19 | Mito vs. realidad: ¿la IA va a reemplazar a tu equipo? (la IA se encarga de borradores y resúmenes, ordenar datos en Excel, tareas repetitivas; tu equipo aporta criterio y revisión, trato humano, decisiones clave) | CTA mensaje / cotización
 - 2026-12-20 | Pregunta gancho / tip Microsoft 365: ¿dónde quedó ese archivo? que la IA lo busque, Copilot para encontrar información (busca en OneDrive y Teams, resume documentos largos, responde con tus archivos, ubica acuerdos y fechas) | CTA mensaje / cotización
 - 2026-12-21 | Tip rápido: ¿la IA no te entendió? seguí la conversación, cómo mejorar una respuesta de la IA (dale un ejemplo, pedilo en una tabla, que te pregunte primero, ajustá tono y largo) | CTA mensaje / cotización
+- 2026-12-22 | Dato/cálculo "hacé la cuenta": ¿cuántas horas se van en tareas repetitivas? (1 h al día × 10 personas × 22 días = 220 h al mes; con IA y automatización ese tiempo vuelve al equipo) | CTA cotización / mensaje

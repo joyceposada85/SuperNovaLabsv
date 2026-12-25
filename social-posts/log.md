@@ -69,3 +69,4 @@
 - 2026-12-21 | Tip rápido: ¿la IA no te entendió? seguí la conversación, cómo mejorar una respuesta de la IA (dale un ejemplo, pedilo en una tabla, que te pregunte primero, ajustá tono y largo) | CTA mensaje / cotización
 - 2026-12-22 | Dato/cálculo "hacé la cuenta": ¿cuántas horas se van en tareas repetitivas? (1 h al día × 10 personas × 22 días = 220 h al mes; con IA y automatización ese tiempo vuelve al equipo) | CTA cotización / mensaje
 - 2026-12-23 | Tip de temporada / 4 pasos: arrancá enero con tu equipo listo para la IA, planificá la capacitación 2027 (detectá necesidades por área, elegí temas IA/Excel/Copilot, definí modalidad y fechas, medí horas y resultados) | CTA plan a la medida / mensaje
+- 2026-12-24 | Caso de uso / temporada: tu equipo descansa, tus procesos siguen; automatización con IA + n8n en las fiestas (respuestas automáticas, consultas guardadas en Excel, alertas solo de lo urgente, resumen listo al regresar) | CTA mensaje / cotización

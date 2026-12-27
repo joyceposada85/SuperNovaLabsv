@@ -216,6 +216,14 @@ export default function Routes({ onRequestCourseInfo }) {
           </motion.p>
         </motion.div>
 
+        <a className="routes__featured" href="/curso-ia.html">
+          <span>
+            <strong>Curso grabado: IA para el trabajo</strong>
+            ChatGPT, Claude, Gemini y Copilot en tareas de oficina, a tu ritmo.
+          </span>
+          <span className="routes__featured-cta">Ver el curso <ArrowRight size={16} aria-hidden="true" /></span>
+        </a>
+
         <motion.div
           ref={gridRef}
           className="routes__grid"

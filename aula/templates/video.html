@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block titulo %}{{ l.titulo }}{% endblock %}{% block c %}<div class="aula">{% include '_lado.html' %}<section class="gap"><h1>{{ l.titulo }}</h1>
+<div class="vid" {% if tipo %}data-url="{{ url_for('aula.avance', n=l.n) }}" data-max="{{ a.maximo }}" data-hecho="{{ a.hecho }}" data-libre="{{ yo.admin }}"{% endif %}>{% include '_video.html' %}</div>
+<p><b>Qué vas a hacer:</b> {{ l.descripcion }}</p>{% if l.archivo %}<p><b>Material de práctica:</b> <a href="{{ url_for('aula.material', n=l.n) }}">{{ l.archivo }}</a></p>{% endif %}
+<div class="row"><a id="sig" class="b p {{ '' if a.hecho or yo.admin else 'off' }}" {% if not (a.hecho or yo.admin) %}aria-disabled="true"{% endif %} href="{{ sig.url }}">{{ 'Ir a la prueba' if sig.tipo == 'prueba' else 'Siguiente video' }}</a></div>
+<p id="nota" class="soft sm" role="status">{{ 'Video completado.' if a.hecho else 'El siguiente paso se abre cuando hayás visto el 90 %.' }}</p></section></div>{% endblock %}
+{% block js %}{% if tipo == 'bunny' %}<script src="{{ url_for('aula.static', filename='player.min.js') }}"></script>{% endif %}{% endblock %}

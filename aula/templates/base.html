@@ -1,0 +1,7 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="csrf" content="{{ csrf }}">
+<title>{% block titulo %}Aula{% endblock %} | SuperNova Lab</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="{{ url_for('aula.static', filename='aula.css') }}?v=1"></head><body>
+<header><div class="w"><a class="m" href="{{ url_for('aula.inicio') }}"><img src="{{ url_for('aula.static', filename='logo.svg') }}" width="36" height="36" alt="">SuperNova Lab</a>
+<nav>{% if yo %}{% if yo.admin %}<a href="{{ url_for('aula.panel') }}">Alumnos</a><a href="{{ url_for('aula.panel_videos') }}">Videos</a><a href="{{ url_for('aula.panel_preguntas') }}">Preguntas</a>{% endif %}<form method="post" action="{{ url_for('aula.salir') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button>Salir</button></form>{% else %}<a href="/curso-ia.html">Ver el curso</a>{% endif %}</nav></div></header>
+<main><div class="w">{% for m in get_flashed_messages() %}<p class="msg" role="status">{{ m }}</p>{% endfor %}{% block c %}{% endblock %}</div></main>
+<footer><div class="w">SuperNova Lab SV · WhatsApp +503 6295-3409 · info@supernovalabsv.com</div></footer>
+{% block js %}{% endblock %}<script src="{{ url_for('aula.static', filename='aula.js') }}?v=1"></script></body></html>

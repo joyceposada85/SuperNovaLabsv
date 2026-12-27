@@ -1,0 +1,1 @@
+{% if tipo == 'bunny' %}<iframe src="{{ src }}" title="{{ l.titulo }}" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen" allowfullscreen></iframe>{% elif tipo %}<video src="{{ src }}" controls controlsList="nodownload" playsinline preload="metadata"></video>{% else %}<p class="soft">Este video se publica pronto.</p>{% endif %}

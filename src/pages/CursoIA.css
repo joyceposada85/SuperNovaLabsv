@@ -2,8 +2,9 @@
 .curso__top { border-bottom: 1px solid var(--linea); }
 .curso__top .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
 .curso__logo { display: flex; align-items: center; gap: 0.75rem; font: 700 1.1rem var(--font-primary); }
-.curso__volver { color: var(--suave); padding: 0.65rem 0; }
-.curso__volver:hover { color: var(--cyan); }
+.curso__nav { display: flex; gap: 1.25rem; }
+.curso__nav a { color: var(--suave); padding: 0.65rem 0; }
+.curso__nav a:hover { color: var(--cyan); }
 
 .curso__hero { background: linear-gradient(115deg, #05070d 35%, #062a4d); padding: 4.5rem 0; }
 .curso__hero .container { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center; }
@@ -42,5 +43,6 @@
   .curso__pasos { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 480px) {
+  .curso__logo { font-size: 0; gap: 0; }
   .curso__pasos { grid-template-columns: 1fr; }
 }

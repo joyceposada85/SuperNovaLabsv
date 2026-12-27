@@ -49,7 +49,7 @@ export default function CursoIA() {
       <header className="curso__top">
         <div className="container">
           <a href="/" className="curso__logo"><LogoMark size={36} />SuperNova Lab SV</a>
-          <a href="/" className="curso__volver">Volver al inicio</a>
+          <nav className="curso__nav" aria-label="Navegación"><a href="/">Inicio</a><a href="/aula/">Entrar a mi aula</a></nav>
         </div>
       </header>
 

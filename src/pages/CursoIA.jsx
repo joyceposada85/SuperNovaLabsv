@@ -3,8 +3,7 @@ import LogoMark from '../components/common/LogoMark';
 import './CursoIA.css';
 
 /* ===== DATOS QUE CAMBIAN: se editan solo aquí ===== */
-const PRECIO = '$15';
-const PRECIO_NORMAL = '$24.99';
+const PRECIO = '$24.95';
 // Enlace de pago de Wompi. Vacío = todavía no se vende y el botón abre WhatsApp.
 const LINK_PAGO = '';
 const WHATSAPP = `https://wa.me/50362953409?text=${encodeURIComponent(
@@ -65,7 +64,7 @@ export default function CursoIA() {
               </p>
               <p className="curso__precio">
                 <strong>{PRECIO}</strong>
-                <span>Precio de preventa.<br />Después, {PRECIO_NORMAL}</span>
+                <span>Un solo pago.<br />Sin mensualidades</span>
               </p>
               <div className="curso__botones">
                 <BotonCompra />

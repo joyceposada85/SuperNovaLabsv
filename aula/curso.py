@@ -1,7 +1,7 @@
 """Contenido inicial del curso. Después todo se edita desde el panel del aula."""
-CURSO = "IA para el trabajo: ChatGPT, Claude, Gemini y Copilot"
+CURSO = "IA para el trabajo: Claude, Gemini y Copilot"
 HORAS = "2.5 horas"
-MODULOS = ["Empezá con buen pie", "ChatGPT para el día a día", "Claude para documentos e informes",
+MODULOS = ["Empezá con buen pie", "Claude para el día a día", "Claude para documentos e informes",
            "Gemini con las herramientas de Google", "Copilot con Microsoft", "¿Cuál uso?", "Proyecto final"]
 FINAL = len(MODULOS)  # la prueba del último módulo es el examen final
 # (módulo, título, minutos, descripción)
@@ -16,7 +16,7 @@ LECCIONES = [
     (4, "Gemini con Gmail y Drive", 12, "Resumir una conversación y hacer preguntas sobre un documento guardado."),
     (5, "Word y Outlook: escribí y respondé más rápido", 12, "Redactar una carta, mejorarla y preparar respuestas a correos."),
     (5, "Excel: fórmulas sin sufrir", 12, "Pedir una fórmula, entenderla y probarla."),
-    (6, "La misma tarea en las cuatro herramientas", 15, "Convertir una lista desordenada de gastos en un resumen y comparar resultados."),
+    (6, "La misma tarea en las tres herramientas", 15, "Convertir una lista desordenada de gastos en un resumen y comparar resultados."),
     (7, "De los datos al informe, revisado y listo", 15, "Analizar un archivo, redactar el informe y detectar errores con una lista de control."),
 ]
 MINIMO_VIDEO = 0.90

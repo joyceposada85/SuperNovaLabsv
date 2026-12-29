@@ -15,7 +15,7 @@
 .curso__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 .curso .btn { font-size: 1rem; }
 
-.curso__tarea { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.curso__tarea { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
 .curso__tarea div { padding: 1.1rem; min-height: 8rem; border: 1px solid #20426a; border-radius: var(--radius-md); background: #0a1a30; color: var(--suave); }
 .curso__tarea div:first-child { grid-column: 1 / -1; min-height: 0; border-color: var(--cyan); background: var(--cyan); color: #00202a; }
 .curso__tarea h2 { font-size: 1.1rem; margin-bottom: 0.4rem; color: var(--white); }
@@ -43,6 +43,8 @@
   .curso__pasos { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 480px) {
+  .curso__tarea { grid-template-columns: 1fr; }
+  .curso__tarea div { min-height: 0; }
   .curso__logo { font-size: 0; gap: 0; }
   .curso__pasos { grid-template-columns: 1fr; }
 }

@@ -12,17 +12,16 @@ const WHATSAPP = `https://wa.me/50362953409?text=${encodeURIComponent(
 
 const modulos = [
   { nombre: 'Empezá con buen pie', videos: [['Qué puede hacer la IA por vos y qué datos no pegar', 12], ['Cómo pedirle bien las cosas', 12]] },
-  { nombre: 'ChatGPT para el día a día', videos: [['Correos difíciles y planes de trabajo', 12], ['Analizá un archivo de Excel', 12]] },
+  { nombre: 'Claude para el día a día', videos: [['Correos difíciles y planes de trabajo', 12], ['Analizá un archivo de Excel', 12]] },
   { nombre: 'Claude para documentos e informes', videos: [['Del documento largo al informe', 13], ['Compará cotizaciones y creá una página sencilla', 12]] },
   { nombre: 'Gemini con las herramientas de Google', videos: [['Investigá y verificá las fuentes', 11], ['Gemini con Gmail y Drive', 12]] },
   { nombre: 'Copilot con Microsoft', videos: [['Word y Outlook: escribí y respondé más rápido', 12], ['Excel: fórmulas sin sufrir', 12]] },
-  { nombre: '¿Cuál uso?', videos: [['La misma tarea en las cuatro herramientas', 15]] },
+  { nombre: '¿Cuál uso?', videos: [['La misma tarea en las tres herramientas', 15]] },
   { nombre: 'Proyecto final', videos: [['De los datos al informe, revisado y listo', 15]] },
 ];
 
 const herramientas = [
-  ['ChatGPT', 'Correos, ideas y análisis de archivos'],
-  ['Claude', 'Documentos largos e informes'],
+  ['Claude', 'Correos, informes y análisis de archivos'],
   ['Gemini', 'Búsqueda, Gmail y Drive'],
   ['Copilot', 'Word, Excel y Outlook'],
 ];
@@ -59,7 +58,7 @@ export default function CursoIA() {
             <div>
               <h1>IA para el trabajo: aprendé cuál usar y cuándo</h1>
               <p className="curso__intro">
-                ChatGPT, Claude, Gemini y Copilot en tareas reales de oficina.
+                Claude, Gemini y Copilot en tareas reales de oficina.
                 12 videos, 2 horas y media, a tu ritmo. No necesitás saber programar.
               </p>
               <p className="curso__precio">
@@ -119,7 +118,7 @@ export default function CursoIA() {
             <ul className="curso__notas">
               <li>Incluye archivos de práctica con datos ficticios y prompts listos para copiar.</li>
               <li>Algunas funciones dependen del plan de cada herramienta. Las suscripciones no están incluidas.</li>
-              <li>Es un curso independiente, sin afiliación con OpenAI, Anthropic, Google ni Microsoft.</li>
+              <li>Es un curso independiente, sin afiliación con Anthropic, Google ni Microsoft.</li>
             </ul>
             <BotonCompra />
           </div>

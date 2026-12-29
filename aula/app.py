@@ -55,6 +55,9 @@ def iniciar():
     c.executescript(ESQUEMA)
     for i, (m, t, mi, d) in enumerate(LECCIONES, 1):
         c.execute("INSERT OR IGNORE INTO lecciones(n,modulo,titulo,minutos,descripcion) VALUES(?,?,?,?,?)", (i, m, t, mi, d))
+    # El curso dejó de incluir ChatGPT: actualiza solo los textos que nadie haya editado
+    c.execute("UPDATE lecciones SET titulo=? WHERE titulo=?", ("La misma tarea en las tres herramientas", "La misma tarea en las cuatro herramientas"))
+    c.execute("UPDATE preguntas SET pregunta=? WHERE pregunta=?", ("¿Cómo comparás tres herramientas de forma justa?", "¿Cómo comparás cuatro herramientas de forma justa?"))
     c.commit(); c.close()
 
 def db():
